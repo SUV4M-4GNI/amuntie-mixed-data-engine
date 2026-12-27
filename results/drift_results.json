@@ -1,0 +1,96 @@
+{
+  "n_seeds": 10,
+  "nsl_kdd_4class": {
+    "control": {
+      "counts": {
+        "none": 10
+      },
+      "mean_js": 0.0235,
+      "mean_js_thr": 0.0595,
+      "mean_unseen_delta": 0.0087,
+      "mean_miss_rate": 0.0,
+      "mean_rare_rate": 0.1785,
+      "mean_oov_rate": 0.0035
+    },
+    "missing_oov_spike": {
+      "counts": {
+        "missing_or_oov_spike": 10
+      },
+      "mean_js": 0.0243,
+      "mean_js_thr": 0.0595,
+      "mean_unseen_delta": 0.2525,
+      "mean_miss_rate": 0.2525,
+      "mean_rare_rate": 0.1463,
+      "mean_oov_rate": 0.2045
+    },
+    "real_kddtest_shift": {
+      "counts": {
+        "distribution_shift": 10
+      },
+      "mean_js": 0.0854,
+      "mean_js_thr": 0.0595,
+      "mean_unseen_delta": 0.0221,
+      "mean_miss_rate": 0.0,
+      "mean_rare_rate": 0.134,
+      "mean_oov_rate": 0.008
+    }
+  },
+  "synthetic_subtle_shift": {
+    "0%": {
+      "counts": {
+        "none": 10
+      },
+      "mean_js": 0.044,
+      "mean_js_thr": 0.0708,
+      "mean_unseen_delta": 0.0112,
+      "mean_miss_rate": 0.0,
+      "mean_rare_rate": 0.1164,
+      "mean_oov_rate": 0.0312
+    },
+    "10%": {
+      "counts": {
+        "none": 10
+      },
+      "mean_js": 0.0556,
+      "mean_js_thr": 0.0708,
+      "mean_unseen_delta": 0.0112,
+      "mean_miss_rate": 0.0,
+      "mean_rare_rate": 0.1164,
+      "mean_oov_rate": 0.0312
+    },
+    "20%": {
+      "counts": {
+        "distribution_shift": 9,
+        "none": 1
+      },
+      "mean_js": 0.0806,
+      "mean_js_thr": 0.0708,
+      "mean_unseen_delta": 0.0112,
+      "mean_miss_rate": 0.0,
+      "mean_rare_rate": 0.1164,
+      "mean_oov_rate": 0.0312
+    },
+    "30%": {
+      "counts": {
+        "distribution_shift": 10
+      },
+      "mean_js": 0.1045,
+      "mean_js_thr": 0.0708,
+      "mean_unseen_delta": 0.0112,
+      "mean_miss_rate": 0.0,
+      "mean_rare_rate": 0.1164,
+      "mean_oov_rate": 0.0312
+    },
+    "100%": {
+      "counts": {
+        "distribution_shift": 10
+      },
+      "mean_js": 0.3126,
+      "mean_js_thr": 0.0708,
+      "mean_unseen_delta": 0.0112,
+      "mean_miss_rate": 0.0,
+      "mean_rare_rate": 0.1164,
+      "mean_oov_rate": 0.0312
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "synthetic_normal_row": {
+    "top": [
+      [
+        "flag_c=C0",
+        12.8
+      ],
+      [
+        "flag_b=B1",
+        12.3
+      ],
+      [
+        "flag_a=A1",
+        12.1
+      ]
+    ],
+    "flags": []
+  },
+  "synthetic_oov_missing_row": {
+    "pred": 1,
+    "top": [
+      [
+        "protocol=<missing>",
+        44.4
+      ],
+      [
+        "service=never_seen_svc",
+        17.7
+      ],
+      [
+        "bytes=<missing>",
+        9.2
+      ]
+    ],
+    "flags": [
+      "protocol: missing",
+      "service: unseen or rare",
+      "bytes: missing"
+    ]
+  },
+  "nsl_kdd_row0": {
+    "top": [
+      [
+        "same_srv_rate=0.04",
+        13.5
+      ],
+      [
+        "service=private",
+        12.1
+      ],
+      [
+        "dst_host_srv_count=10",
+        9.5
+      ]
+    ],
+    "flags": []
+  },
+  "faithfulness_60_rows": {
+    "mode_median_masking": {
+      "top3_mean_drop": 0.6103,
+      "random3_mean_drop": 0.2524
+    },
+    "missing_token_injection": {
+      "top3_mean_drop": 0.3736,
+      "random3_mean_drop": 0.3287,
+      "note": "Injecting <MISSING> adds OOD shift confound; mode/median is the baseline reference."
+    }
+  },
+  "prototype_check": {
+    "path": "demo_artifacts/compact_prototype.joblib",
+    "size_mb": 5.97,
+    "live_1row_predict_plus_explain_ms": 20.92
+  }
+}

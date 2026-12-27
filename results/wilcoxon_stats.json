@@ -1,0 +1,76 @@
+{
+  "n_seeds": 10,
+  "min_two_sided_p": 0.001953,
+  "comparisons": [
+    {
+      "a": "ours_0",
+      "b": "onehot_kmeans_0",
+      "mean_diff_pp": 2.473,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.001953,
+      "p_holm": 0.013672
+    },
+    {
+      "a": "ours_0",
+      "b": "quantile_kmeans_0",
+      "mean_diff_pp": 0.408,
+      "wins": 7,
+      "ties": 0,
+      "losses": 3,
+      "p_exact": 0.130859,
+      "p_holm": 0.130859
+    },
+    {
+      "a": "ours_0",
+      "b": "ours_uniform_0",
+      "mean_diff_pp": 3.463,
+      "wins": 9,
+      "ties": 0,
+      "losses": 1,
+      "p_exact": 0.003906,
+      "p_holm": 0.015625
+    },
+    {
+      "a": "diverse_test",
+      "b": "random_test",
+      "mean_diff_pp": 8.601,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.001953,
+      "p_holm": 0.013672
+    },
+    {
+      "a": "tworound_test",
+      "b": "random_test",
+      "mean_diff_pp": 8.17,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.001953,
+      "p_holm": 0.013672
+    },
+    {
+      "a": "tworound_test",
+      "b": "forest_test",
+      "mean_diff_pp": 2.132,
+      "wins": 9,
+      "ties": 0,
+      "losses": 1,
+      "p_exact": 0.009766,
+      "p_holm": 0.019531
+    },
+    {
+      "a": "tworound_test",
+      "b": "logreg_test",
+      "mean_diff_pp": 3.102,
+      "wins": 9,
+      "ties": 0,
+      "losses": 1,
+      "p_exact": 0.003906,
+      "p_holm": 0.015625
+    }
+  ]
+}

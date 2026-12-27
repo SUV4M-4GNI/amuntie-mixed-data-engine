@@ -1,0 +1,5 @@
+n,regime,feat_dim,proj_dim,fit_s,al50_s,total_s,peak_tracemalloc_mb,rss_before_mb,rss_after_mb,os_peak_rss_mb
+1000,full_kmeans+svd32,1018,32,1.278,2.498,3.776,17.05,188.68,206.4,210.66
+5000,minibatch_kmeans+svd32,968,32,2.295,5.297,7.593,78.55,190.47,243.6,276.93
+10000,minibatch_kmeans+svd32,968,32,3.815,7.939,11.754,156.25,192.55,286.41,361.99
+20000,minibatch_kmeans+svd32,958,32,6.544,16.469,23.013,308.61,196.46,364.19,517.04
