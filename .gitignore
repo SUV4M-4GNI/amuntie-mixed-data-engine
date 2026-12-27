@@ -13,3 +13,5 @@ __pycache__/
 .github/
 
 *.pdf
+
+docs/AI_DEBUGGING_LOG.md
