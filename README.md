@@ -225,6 +225,6 @@ The dashboard works directly out of the box with the three built-in datasets (`S
 
 ## Team & License
 
-- **Team:** Suvam Bhattacharya, Indrajit, Chinmoy, Avik
+- **Team:** Suvam Bhattacharya, Indrajit Mondal, Chinmoy Pal, Avik Sahoo
 - **License:** [MIT License](LICENSE)
 - **Additional docs:** [AUDIT.md](AUDIT.md) · [docs/ALGORITHM_AND_METHODOLOGY.md](docs/ALGORITHM_AND_METHODOLOGY.md) · [docs/REPORT_DATA_SUMMARY.md](docs/REPORT_DATA_SUMMARY.md) · [docs/VIVA_PREP.md](docs/VIVA_PREP.md)
